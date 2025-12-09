@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+pydantic
+google-genai
+msal
+psycopg[binary]
+psycopg-pool
